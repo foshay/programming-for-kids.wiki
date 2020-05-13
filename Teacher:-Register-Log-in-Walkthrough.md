@@ -13,5 +13,6 @@ Welcome teacher, here is a short walkthrough on how to register/log-in on the ap
 ![LogInScreenStudent](https://user-images.githubusercontent.com/41708735/81872303-5b3d4e00-952e-11ea-8a7e-e51d43e86939.PNG)
 
 **Step 5:** Pick an option, by either pressing a button on the home screen, or open the hamburger menu in the right top.
+![HomeScreenTeacher](https://user-images.githubusercontent.com/41708735/81874542-ecaebf00-9532-11ea-8489-3955e87da0a4.PNG)
 
 **Next Walkthrough:** ["Teacher: Hello World!"](https://github.com/foshay/programming-for-kids/wiki/Teacher:-%22Hello-World!%22)
