@@ -10,7 +10,7 @@ Welcome teacher, here is a short walkthrough on how to register/log-in on the ap
 ![LogInScreenTeacher](https://user-images.githubusercontent.com/41708735/81874084-00a5f100-9532-11ea-88a7-bff75d9b708f.PNG)
 
 **Step 4:** You've reached the Log in screen, fill in your username and password, and press the Log in button.
-![LogInScreenTeacher](https://user-images.githubusercontent.com/41708735/81874611-11a33200-9533-11ea-97fa-e63d843edfc4.PNG)
+![LogInScreenTeacher2](https://user-images.githubusercontent.com/41708735/81874694-42836700-9533-11ea-812d-162e556864ed.PNG)
 
 **Step 5:** Pick an option, by either pressing a button on the home screen, or open the hamburger menu in the right top.
 ![HomeScreenTeacher](https://user-images.githubusercontent.com/41708735/81874542-ecaebf00-9532-11ea-8489-3955e87da0a4.PNG)
