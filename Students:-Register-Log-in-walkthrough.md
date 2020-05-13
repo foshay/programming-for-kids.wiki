@@ -16,4 +16,4 @@ Welcome student, here is a short walkthrough on how to use the application.
 **Step 5:** Pick an option, by either pressing a button on the home screen, or open the hamburger menu in the right top.
 ![HomeScreenStudent](https://user-images.githubusercontent.com/41708735/81872556-c9821080-952e-11ea-824a-80074845ac20.PNG)
 
-
+**Next Walkthrough:** "Hello World!" walkthrough https://github.com/foshay/programming-for-kids/wiki/Students:-%22Hello-World!%22-walkthrough
