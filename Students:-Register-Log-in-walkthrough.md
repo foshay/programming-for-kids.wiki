@@ -3,7 +3,7 @@ Welcome student, here is a short walkthrough on how to register/log-in on the ap
 **Step 1:** The login/register screen, if you have a an account pick the log in button _!Go to step 4!_, otherwise pick the register button.
 ![StartScreen](https://user-images.githubusercontent.com/41708735/81871189-28925600-952c-11ea-9cac-0582f480a69f.PNG)
 
-**Step 2:** In the next screen to register pick the New Student button, or pick back if you already had an account.
+**Step 2:** In the next screen to register pick the New Student button, or pick the back button if you already had an account.
 ![RegisterOptions](https://user-images.githubusercontent.com/41708735/81871447-a6eef800-952c-11ea-8691-3c8fba0482d1.PNG)
 
 **Step 3:** Fill out the given fields with your information and press the Register Student button. If the username already exist you must think of a different one. If you already had an account press the Log in Instead button.
