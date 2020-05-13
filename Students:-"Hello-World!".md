@@ -1,8 +1,13 @@
 <Walkthrough app uses and how to complete the intro "Hello World!" lesson>
 Welcome student, here is a short walkthrough on how to use the application.
 
-**Step 1:** The login/register screen, if you have a an account pick the log in button, otherwise pick the register button
+**Step 1:** The login/register screen, if you have a an account pick the log in button _Go to step 4_, otherwise pick the register button.
 ![StartScreen](https://user-images.githubusercontent.com/41708735/81871189-28925600-952c-11ea-9cac-0582f480a69f.PNG)
 
-**Step 2:** In the next screen to register pick the New Student button
+**Step 2:** In the next screen to register pick the New Student button, or pick back if you already had an account.
 ![RegisterOptions](https://user-images.githubusercontent.com/41708735/81871447-a6eef800-952c-11ea-8691-3c8fba0482d1.PNG)
+
+**Step 3:** Fill out the given fields with your information and press the Register Student button. If the username already exist you must think of a different one. If you already had an account press the Log in Instead button.
+![RegisterScreenStudent](https://user-images.githubusercontent.com/41708735/81871949-a6a32c80-952d-11ea-8fc6-223235b1eb6d.PNG)
+
+
