@@ -16,3 +16,5 @@ Welcome teacher, here is a short walkthrough on how to register/log-in on the ap
 ![HomeScreenTeacher](https://user-images.githubusercontent.com/41708735/81874542-ecaebf00-9532-11ea-8489-3955e87da0a4.PNG)
 
 **Next Walkthrough:** ["Teacher: Hello World!"](https://github.com/foshay/programming-for-kids/wiki/Teacher:-%22Hello-World!%22)
+
+[Home](https://github.com/foshay/programming-for-kids/wiki)
