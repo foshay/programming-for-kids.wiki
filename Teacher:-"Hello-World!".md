@@ -51,3 +51,4 @@ Welcome teacher, here is a short walk through on how to Create a "Hello World!" 
 **Step 5:** If the blocks are all in the correct spot, the lesson must be saved. This is done by scrolling to the top of the page, and clicking the "Save" button.
 ![TeachSaveLesson1](https://user-images.githubusercontent.com/41708735/81879139-c131d180-953e-11ea-8f01-129132ba24eb.PNG)
 
+[Home](https://github.com/foshay/programming-for-kids/wiki)
