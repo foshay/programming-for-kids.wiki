@@ -9,3 +9,9 @@ Welcome student, here is a short walk through on how to complete the "Hello Worl
 ![LessonMenuStudent](https://user-images.githubusercontent.com/41708735/81873677-1961d700-9531-11ea-8ad1-fd8c89a46f91.PNG)
 
 **Step 3:** You should have reached the screen as seen below. Read what the goal is of the lesson.
+
+
+
+!!!!!!!!!!!!at bottom
+
+[Home](https://github.com/foshay/programming-for-kids/wiki)
