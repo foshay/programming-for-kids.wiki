@@ -7,7 +7,7 @@ Welcome teacher, here is a short walkthrough on how to register/log-in on the ap
 ![RegisterOptions](https://user-images.githubusercontent.com/41708735/81871447-a6eef800-952c-11ea-8691-3c8fba0482d1.PNG)
 
 **Step 3:** Fill out the given fields with your information and press the Register Teacher button. If the username already exist you must think of a different one. If you already had an account press the Log in Instead button.
-![LogInScreenTeacher](https://user-images.githubusercontent.com/41708735/81874084-00a5f100-9532-11ea-88a7-bff75d9b708f.PNG)
+![LogInScreenTeacher](https://user-images.githubusercontent.com/41708735/81989441-137ffa80-95f2-11ea-8739-18a8591d1fc4.PNG)
 
 **Step 4:** You've reached the Log in screen, fill in your username and password, and press the Log in button.
 ![LogInScreenTeacher2](https://user-images.githubusercontent.com/41708735/81874694-42836700-9533-11ea-812d-162e556864ed.PNG)
