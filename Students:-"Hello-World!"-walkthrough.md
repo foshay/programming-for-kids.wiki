@@ -36,6 +36,8 @@ To follow this walk through just must be logged in, if you have not logged in fo
 
 ![blocklyStudent4](https://user-images.githubusercontent.com/41708735/81987736-1a593e00-95ef-11ea-8659-44e98230725e.PNG)
 
-!!!!!!!!!!!!bottom!!!!
+**Step 7:** Return to the lesson menu, by clicking the hamburger menu in the right top, and picking the "Lessons" option.
+
+![StudentHamburger](https://user-images.githubusercontent.com/41708735/81988139-cdc23280-95ef-11ea-92c0-c8c65d80c4bc.PNG)
 
 [Home](https://github.com/foshay/programming-for-kids/wiki)
