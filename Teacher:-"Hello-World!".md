@@ -1,5 +1,7 @@
 Welcome teacher, here is a short walk through on how to Create a "Hello World!" Lesson on the application.
 
+To follow this walk through just must be logged in, if you have not logged in follow this link: ["Teacher Register/Log-in"](https://github.com/foshay/programming-for-kids/wiki/Teacher:-Register-Log-in-Walkthrough)
+
 **Step 1:** In the teacher home screen pick New Lesson or from the Manage Lesson screen pick Create New Lesson.
 ![NewLesson1](https://user-images.githubusercontent.com/41708735/81875143-78751b00-9534-11ea-9afb-bf561393df13.PNG)
 ![NewLesson2](https://user-images.githubusercontent.com/41708735/81875144-790db180-9534-11ea-8e9d-c12c2239c500.PNG)
