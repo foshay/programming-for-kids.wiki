@@ -22,7 +22,15 @@ To follow this walk through just must be logged in, if you have not logged in fo
 
 **Step 4:** The goal of this assignment is to return Hello World!, which means the script is expecting a text block. Find a the "Text" tab from the toolbox on the left and attach it to the usercode block. 
 
+![blocklyStudent1](https://user-images.githubusercontent.com/41708735/81986936-9eaac180-95ed-11ea-92f9-2d0c69cfd589.PNG)
 
+**Step 5:** The usercode will now return an empty text block, so there is one more step needed to complete the task. The text block needs to filled with "Hello World!", as seen below.
+
+![blocklyStudent2](https://user-images.githubusercontent.com/41708735/81987299-31e3f700-95ee-11ea-8128-7344b2a84419.PNG)
+
+**Step 6:** Now to check if your code is correct you must press the "Grade code" button. If the code is correct, your score will be 100.
+
+![blocklyStudent3](https://user-images.githubusercontent.com/41708735/81987613-d5350c00-95ee-11ea-9390-ec4de4aef134.PNG)
 
 !!!!!!!!!!!!bottom!!!!
 
