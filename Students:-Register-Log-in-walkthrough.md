@@ -16,3 +16,5 @@ Welcome student, here is a short walkthrough on how to register/log-in on the ap
 ![HomeScreenStudent](https://user-images.githubusercontent.com/41708735/81872556-c9821080-952e-11ea-824a-80074845ac20.PNG)
 
 **Next Walkthrough:** ["Student: Hello World!"](https://github.com/foshay/programming-for-kids/wiki/Students:-%22Hello-World!%22-walkthrough)
+
+[Home](https://github.com/foshay/programming-for-kids/wiki)
