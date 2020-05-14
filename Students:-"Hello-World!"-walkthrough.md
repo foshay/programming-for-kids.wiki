@@ -28,9 +28,13 @@ To follow this walk through just must be logged in, if you have not logged in fo
 
 ![blocklyStudent2](https://user-images.githubusercontent.com/41708735/81987299-31e3f700-95ee-11ea-8128-7344b2a84419.PNG)
 
-**Step 6:** Now to check if your code is correct you must press the "Grade code" button. If the code is correct, your score will be 100.
+**Step 6:** Now to check if your code is correct you must press the "Grade code" button, at the left bottom. If the code is correct, your score will be 100.
 
 ![blocklyStudent3](https://user-images.githubusercontent.com/41708735/81987613-d5350c00-95ee-11ea-9390-ec4de4aef134.PNG)
+
+**Otherwise**, if your code is not 100, that means you did not put in the correct code, which in this case will give you 0 points.
+
+![blocklyStudent4](https://user-images.githubusercontent.com/41708735/81987736-1a593e00-95ef-11ea-8659-44e98230725e.PNG)
 
 !!!!!!!!!!!!bottom!!!!
 
