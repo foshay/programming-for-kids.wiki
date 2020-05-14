@@ -20,7 +20,9 @@ To follow this walk through just must be logged in, if you have not logged in fo
 
 ![hidetoolbar](https://user-images.githubusercontent.com/41708735/81879293-33a2b180-953f-11ea-9c2a-5d41ed5a9733.PNG)
 
-**Step 4:** 
+**Step 4:** The goal of this assignment is to return Hello World!, which means the script is expecting a text block. Find a the "Text" tab from the toolbox on the left and attach it to the usercode block. 
+
+
 
 !!!!!!!!!!!!bottom!!!!
 
