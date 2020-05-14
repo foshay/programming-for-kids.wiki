@@ -10,9 +10,13 @@ Welcome teacher, here is a short walk through on how to Create a "Hello World!" 
 **Step 3:** Adjusting the blockly component. This is the component that will grade the work of the student, depending on how you put the blockly component together. The blockly component at first, should look like below.
 ![blocklyTeach1](https://user-images.githubusercontent.com/41708735/81875659-a1e27680-9535-11ea-921c-3065c81320af.PNG)
 
-**Hint:** If you want to delete any unnecessary blocks, just drag an drop it in the trash can, which is in the right bottom of blockly.
+**Hint1:** If you want to delete any unnecessary blocks, just drag an drop it in the trash can, which is in the right bottom of blockly.
 
 ![trashcan](https://user-images.githubusercontent.com/41708735/81879000-584a5980-953e-11ea-9568-e36aea3561b5.PNG)
+
+**Hint 2:** If you want to minimize the blockly toolbar, click the blue button shown below.
+
+![hidetoolbar](https://user-images.githubusercontent.com/41708735/81879293-33a2b180-953f-11ea-9c2a-5d41ed5a9733.PNG)
 
 **Step 4:** To check if what the Student has created is correct, we want to use an if block from the "Logic" tab in the toolbar and place it in the grade block.
 
@@ -42,7 +46,7 @@ Welcome teacher, here is a short walk through on how to Create a "Hello World!" 
 
 ![blocklyTeach7](https://user-images.githubusercontent.com/41708735/81878784-e83bd380-953d-11ea-8a8b-537a2a6c68cf.PNG)
 
-**Small Summary** In the grade block, the if block compares the User code with the text block. If the condition is true, user code same as the text block, **do** will set the result to 100. If the condition is false, **else** will set the result to 0. The grade script will return the value that result holds , which will be the score the students gets for the lesson.
+**Small Summary** In the grade block, the **if** block compares the User code with the text block. If the condition is true, user code same as the text block, **do** will set the result to 100. If the condition is false, **else** will set the result to 0. The grade script will return the value that result holds , which will be the score the students gets for the lesson.
 
 **Step 5:** If the blocks are all in the correct spot, the lesson must be saved. This is done by scrolling to the top of the page, and clicking the "Save" button.
 ![TeachSaveLesson1](https://user-images.githubusercontent.com/41708735/81879139-c131d180-953e-11ea-8f01-129132ba24eb.PNG)
