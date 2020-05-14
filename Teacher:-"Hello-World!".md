@@ -16,7 +16,7 @@ Welcome teacher, here is a short walk through on how to Create a "Hello World!" 
 
 **Next** we take the User Code block from the "User code" tab and connect it to the if block. 
 
-[blocklyTeach3](https://user-images.githubusercontent.com/41708735/81876548-d0f9e780-9537-11ea-9979-cc9d5d52bb21.PNG)
+![blocklyTeach3](https://user-images.githubusercontent.com/41708735/81876548-d0f9e780-9537-11ea-9979-cc9d5d52bb21.PNG)
 
 **Next**, you want to set the condition, which in this case we take from the "Text" tab and connect it with the User code block. Now type between the quotes the result you expect from your student, which in this case is "Hello World!".
 
