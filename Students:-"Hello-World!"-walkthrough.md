@@ -1,6 +1,6 @@
 Welcome student, here is a short walk through on how to complete the "Hello World!" lesson on the application.
 
-*To follow this walk through just must be logged in, if you have not logged in follow this link: ["Student: Register/Log-In"](https://github.com/foshay/programming-for-kids/wiki/Students:-Register-Log-in-walkthrough)
+To follow this walk through just must be logged in, if you have not logged in follow this link: ["Student: Register/Log-In"](https://github.com/foshay/programming-for-kids/wiki/Students:-Register-Log-in-walkthrough)
 
 **Step 1:** From the home screen pick the lesson button.
 ![HomeScreenStudent](https://user-images.githubusercontent.com/41708735/81872556-c9821080-952e-11ea-824a-80074845ac20.PNG)
