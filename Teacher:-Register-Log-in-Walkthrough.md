@@ -7,7 +7,7 @@ Welcome teacher, here is a short walkthrough on how to register/log-in on the ap
 ![RegisterOptions](https://user-images.githubusercontent.com/41708735/81871447-a6eef800-952c-11ea-8691-3c8fba0482d1.PNG)
 
 **Step 3:** Fill out the given fields with your information and press the Register Teacher button. If the username already exist you must think of a different one. If you already had an account press the Log in Instead button.
-**Teacher OTP:** If there is any confusion with what to do at the OTP follow this [Link](https://github.com/foshay/programming-for-kids/blob/master/README.md), and read the Teacher Registration Authentication section.
+**Teacher OTP:** If there is any confusion with what to do at the OTP follow this [Link](https://github.com/foshay/programming-for-kids/blob/master/README.md), and read the "Teacher Registration Authentication" section.
 ![LogInScreenTeacher](https://user-images.githubusercontent.com/41708735/81990765-a9b52000-95f4-11ea-892d-1a127100dcad.PNG)
 
 **Step 4:** You've reached the Log in screen, fill in your username and password, and press the Log in button.
