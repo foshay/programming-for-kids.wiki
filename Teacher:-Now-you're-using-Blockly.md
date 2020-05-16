@@ -26,10 +26,18 @@ To follow this walk through just must be logged in, if you have not logged in fo
 
 **step 5:** Now we create a variable called for example "StudentAnswer" and set it to what the UserCode contains. This is done in the same type of way as step 4. Your blocks should look like below.
 
-![TeachStep5](https://user-images.githubusercontent.com/41708735/82108925-aaec6700-9732-11ea-897e-f816a2a195c3.PNG)
+![TeachStep5](https://user-images.githubusercontent.com/41708735/82108990-35cd6180-9733-11ea-923a-d5672b889b9c.PNG)
 
 **step 6:** The flag block will be used for the "for" loop we create next. The for loop will check if the provided answer of the student is correct. The students answer is a list of values, which should be in ascending order. To check if the order is incorrect, we check if the current value is higher than the next value in the list. Lets start by attaching a "for" loop from the "Loops" tab under the flag. We want to be sure that we don't loop too much or too far. So we set that we loop from 1 to "length of 'StudentAnswer' - 1" by 1. We do this with "length of" block from the "Lists" tab, the "'' - ''" block from the "Math" tab, and a "StudentAnswer" block. Your blocks should look like below.
 
-![TeachStep6](https://user-images.githubusercontent.com/41708735/82108944-d8391500-9732-11ea-9003-13803c13fe6e.PNG)
+![TeachStep6](https://user-images.githubusercontent.com/41708735/82108991-3665f800-9733-11ea-8594-2029d4edf3a7.PNG)
 
-**Step 7:** Now within the for loop, we put an "if" block with a condition to check if the order is incorrect. We check if
+**Step 7:** Now within the for loop, we put an "if" block with a condition to check if the order is incorrect. We check if the value of "StudentAnswer" at position i is bigger than the value of "StudentAnswer" at position i + 1. If the condition is correct we change or flag to false, which means that the answer the student provided was incorrect. If the the condition is incorrect, nothing happens, which will mean the flag will not change. If the flag never changes to false, thus stay true, the students answer was correct. So connect to the "do" slot a "set flag to" block that is connected to a "false" block. Your blocks should look like below.
+
+![TeachStep7](https://user-images.githubusercontent.com/41708735/82109140-17b43100-9734-11ea-9d05-6a441e8e0635.PNG)
+
+**Step 8:** Now we one more "if" block, that checks what flag is. We want to set it to "if flag = true", do "set return to 100" (the block we took out in step 4), else "set return to 0". The "else" can be added by clicking on the "gear" icon of the "if" block, then drag and drop the else to the right. Your blocks should look like below.
+
+![TeachStep8](https://user-images.githubusercontent.com/41708735/82109301-17686580-9735-11ea-8cef-1eff35ecacae.PNG)
+
+[Home](https://github.com/foshay/programming-for-kids/wiki)
