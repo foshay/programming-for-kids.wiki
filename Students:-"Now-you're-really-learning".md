@@ -31,3 +31,17 @@ This walk through is more advanced, if you haven't done the "Hello World!" walk 
 **Step 6:** We swap back to the Quicksort function, to put in blocks to tell it what it needs to do. We will put in an "if" block from the "logic" tab. We set the condition to check if low is smaller than high (low < high). To implement this, check the "Math" and "Variables" tabs for the needed blocks. If the condition correct we set a variable, which we now create, to a value gained from a function we will create in the next step. Your results should look as below.
 
 ![StudStep6](https://user-images.githubusercontent.com/41708735/82104137-f3495c00-9715-11ea-90a5-1695522dd206.PNG)
+
+**Step 7:** Create a second function, this time with return, and call "partition". This function will take the last element (high) as a pivot. The pivot will be placed in the correct spot in the list, and will move all the smaller values to the left of the pivot, and the bigger values right of the pivot. The "partition" function will also need to work with "array", "low" and high, so add these in by clicking on the gear icon of the function. Your result should look as below.
+
+![StudStep7](https://user-images.githubusercontent.com/41708735/82104692-212fa000-9718-11ea-9a2b-7d7009afe533.PNG)
+
+**Step 8:** Now we implement the partition function, so all created blocks go in the "partition" block. Create a variable i and set to low - 1 (i = low - 1) , this is the index of the smaller element. Now, create the varaible pivot and set it to value that is at position "high" of the array. This is done by "set pivot to" block attached to the "in list array get # high" block, which can be found in "Variables" and "Lists" tabs. Your result should look as below.
+
+![StudStep8](https://user-images.githubusercontent.com/41708735/82105120-edee1080-9719-11ea-8457-4f6683bb1eea.PNG)
+
+**Step 9:** Next we set a for loop, which starts at index "low" and finish when it's at index "high - 1". This block can be found in the "Loops" tab, connect it under the "pivot" block. The for loop block should look like: "count with 'j' from 'low' to 'high - 1' by 1". In this for loop we will check the condition if the value in the "array" at position 'j' is smaller than the value of "pivot" (if array[j] < pivot). This done so we can start swapping values. To get this condition in your if statement, you need to us the "compare" block out of the "Logic" tab, and fill the left part with the "in list 'array' get # 'j'" from the "Lists" tab. The right part needs the variable pivot. Your result should look as below.
+
+![StudStep9](https://user-images.githubusercontent.com/41708735/82105490-d152d800-971b-11ea-8349-e63172ee4e2b.PNG)
+
+**Step 10:**
