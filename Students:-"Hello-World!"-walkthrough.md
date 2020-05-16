@@ -40,4 +40,6 @@ To follow this walk through just must be logged in, if you have not logged in fo
 
 ![StudentHamburger](https://user-images.githubusercontent.com/41708735/81988139-cdc23280-95ef-11ea-92c0-c8c65d80c4bc.PNG)
 
+**Next Walk through:** ["Students: "Now you're really learning""](https://github.com/foshay/programming-for-kids/wiki/Students:-%22Now-you're-really-learning%22)
+
 [Home](https://github.com/foshay/programming-for-kids/wiki)
