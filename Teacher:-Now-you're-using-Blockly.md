@@ -1,4 +1,3 @@
-<More in depth guide on using Blockly. For example, making a quicksort testing algorithm>
 Welcome teacher, here is a short walk through on how to Create a "Now you're using blockly" Lesson on the application. For this lesson we check if the students did their Quicksort algorithm correct.
 
 To follow this walk through just must be logged in, if you have not logged in follow this link: ["Teacher Register/Log-in"](https://github.com/foshay/programming-for-kids/wiki/Teacher:-Register-Log-in-Walkthrough)
