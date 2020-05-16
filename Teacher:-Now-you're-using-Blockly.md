@@ -36,7 +36,7 @@ To follow this walk through just must be logged in, if you have not logged in fo
 
 ![TeachStep7](https://user-images.githubusercontent.com/41708735/82109140-17b43100-9734-11ea-9d05-6a441e8e0635.PNG)
 
-**Step 8:** Now we one more "if" block, that checks what flag is. We want to set it to "if flag = true", do "set return to 100" (the block we took out in step 4), else "set return to 0". The "else" can be added by clicking on the "gear" icon of the "if" block, then drag and drop the else to the right. Your blocks should look like below.
+**Step 8:** Now we need one more "if" block, that checks what flag is. We want to set it to "if flag = true", do "set return to 100" (the block we took out in step 4), else "set return to 0". The "else" can be added by clicking on the "gear" icon of the "if" block, then drag and drop the else to the right. Your blocks should look like below.
 
 ![TeachStep8](https://user-images.githubusercontent.com/41708735/82109301-17686580-9735-11ea-8cef-1eff35ecacae.PNG)
 
