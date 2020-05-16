@@ -44,4 +44,32 @@ This walk through is more advanced, if you haven't done the "Hello World!" walk 
 
 ![StudStep9](https://user-images.githubusercontent.com/41708735/82105490-d152d800-971b-11ea-8349-e63172ee4e2b.PNG)
 
-**Step 10:**
+**Step 10:** When the if condition is met we want to start swapping values around in "array". First we increment the index of smaller element, which means we do i + 1. In this case we do this by using the "change 'i' by 1" block. _Next we start actually swapping the found values to the left of the pivot. This is done by creating a temporary variable, which we fill with the value from "array" at positon "i". Now we replace the value from "array" at positon "i", with the value from "array" at positon "j". Last we replace the value from "array" at positon "j" with the value from the temporary variable, which actually was the original value from "array" at positon "i" before it got changed._ Create a variable block called "temp" and set it to "in list 'array' get # 'i'" block.
+Now get a "in list array set # 'i' as ''" block, and fill the last part with the value of "array" list at position j. Final set the value of "array" list at position j as the value of the "temp" variable. Your result should look as below.
+
+![StudStep10](https://user-images.githubusercontent.com/41708735/82106027-d9f8dd80-971e-11ea-8c9b-837a5682dcc3.PNG)
+
+**Step 11:** The for loop is done, but the partition function is not. We should swap the ending index, with the current index of smaller element plus 1. This puts the pivot in the correct spot of the array. This is done in the exact same way as the swapping explained in step 9. This is why some coders will make it a function, so they can just call the function, instead of retyping the same code. The blocks needed, is a temporary variable with the value of array[i + 1], then we set the array[i + 1] value as array[high], final we set the array[high] as the value of the temporary variable. Your result should look as below.
+
+![StudStep11](https://user-images.githubusercontent.com/41708735/82106395-ed0cad00-9720-11ea-8420-09c2b4259bee.PNG)
+
+**Step 11:** To finish up the partition function, we want to tell at which index we have put the pivot. So at the bottom of the function we return that position, which is i + 1. Attach the "i + 1" block to the return slot. This function should now put all low values left of the pivot and high values right of the pivot. Your result should look as below.
+
+![StudStep12](https://user-images.githubusercontent.com/41708735/82106468-77eda780-9721-11ea-9aa3-68f68fd8634f.PNG)
+
+**Step 13:** We are getting close to the end. Next we have to finish up the Quicksort function. Lets set the pi variable with the partition function, from the "Functions" tab. Fill the slot array with "array", low with "low" and high with "high", so that the list and indexes are passed to the function. Your result should look as below.
+
+![StudStep13](https://user-images.githubusercontent.com/41708735/82106556-24c82480-9722-11ea-88a4-e5eb06c0aa94.PNG)
+
+**Step 14:** Now comes the real magic of the Quicksort algorithm. _We call the function within itself, but the values we pass in the function split the list in half. We will have the left side of the current pivot, and right side of the current pivot.Now for explanation we take the left side, which goes through the Quicksort function, which means it will go through the partition function, which creates another pivot and puts smaller values left of the pivot, and bigger values right of the pivot. This process keeps happening until the if statement in the Quicksort function is false, which by then should mean that all values have been swapped around to be in the correct order._ This is implemented quite easy, within the "if" block we call the Quicksort function, with the block from the "Functions" tab, we do this twice (left and right side). The first function we fill the array slot with "array", the low slot with "low" and the high slot with "pi - 1". The second function we also fill the array slot with "array", the low slot with "pi + 1" and the high slot with "high". Your result should look as below.
+
+![StudStep14](https://user-images.githubusercontent.com/41708735/82106968-90ab8c80-9724-11ea-9d3a-a57be96648c4.PNG)
+
+**Step 15:** There is only one step left, which is turn in your result. In your "usercode" block at return attach a "Numbers" list block, which should now contain an ordered list of values. Your result should look as below.
+
+![StudStep15](https://user-images.githubusercontent.com/41708735/82107035-ff88e580-9724-11ea-9951-832865068f56.PNG)
+
+**All blocks together:**
+
+![StudStepFinal](https://user-images.githubusercontent.com/41708735/82107098-6c9c7b00-9725-11ea-8d3c-0a0c5e27b6d9.PNG)
+
