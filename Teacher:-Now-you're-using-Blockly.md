@@ -24,7 +24,7 @@ To follow this walk through just must be logged in, if you have not logged in fo
 
 ![TeachStep4](https://user-images.githubusercontent.com/41708735/82108465-d53c2580-972e-11ea-8e24-35ffb0b11963.PNG)
 
-**step 5:** The flag block will be used for the "for" loop we create next. The for loop will check if the provided answer of the student is correct. The students answer is a list of values, which should be in ascending order. To check if the order is incorrect, we check if the current value is higher than the next value in the list. Lets start by attaching a "for" loop from the "Loops" tab under the flag. We want to be sure that we don't loop too much or too far. So we set that we loop from 1 to "length of 'User Code' - 1" by 1. We do this with "length of" block from the "Lists" tab, the "'' - ''" block from the "Math" tab, and a "User Code" block. Your blocks should look like below.
+**step 5:** The flag block will be used for the "for" loop we create next. The for loop will check if the provided answer of the student is correct. The students answer is a list of values, which should be in ascending order. To check if the order is incorrect, we check if the current value is higher than the next value in the list. Lets start by attaching a "for" loop from the "Loops" tab under the flag. We want to be sure that we don't loop too much or too far. So we set that we loop from 1 to "length of 'StudentAnswer' - 1" by 1. We do this with "length of" block from the "Lists" tab, the "'' - ''" block from the "Math" tab, and a "StudentAnswer" block. Your blocks should look like below.
 
 ![TeachStep5](https://user-images.githubusercontent.com/41708735/82108729-dcfcc980-9730-11ea-84f4-4ae08394237e.PNG)
 
