@@ -53,4 +53,6 @@ To follow this walk through just must be logged in, if you have not logged in fo
 **Step 5:** If the blocks are all in the correct spot, the lesson must be saved. This is done by scrolling to the top of the page, and clicking the "Save" button.
 ![TeachSaveLesson1](https://user-images.githubusercontent.com/41708735/81879139-c131d180-953e-11ea-8f01-129132ba24eb.PNG)
 
+**Next Walkthrough:** ["Teacher: Now you're using Blockly"](https://github.com/foshay/programming-for-kids/wiki/Teacher:-Now-you're-using-Blockly)
+
 [Home](https://github.com/foshay/programming-for-kids/wiki)
