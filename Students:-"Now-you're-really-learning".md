@@ -73,3 +73,4 @@ Now get a "in list array set # 'i' as ''" block, and fill the last part with the
 
 ![StudStepFinal](https://user-images.githubusercontent.com/41708735/82107098-6c9c7b00-9725-11ea-8d3c-0a0c5e27b6d9.PNG)
 
+[Home](https://github.com/foshay/programming-for-kids/wiki)
