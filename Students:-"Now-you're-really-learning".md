@@ -1,4 +1,4 @@
-Welcome student, here is a short walk through on how to complete the "Hello World!" lesson on the application.
+Welcome student, here is a short walk through on how to complete the "Now you're really learning" lesson on the application. We will implement the Quicksort algorithm.
 
 To follow this walk through just must be logged in, if you have not logged in follow this link: ["Student: Register/Log-In"](https://github.com/foshay/programming-for-kids/wiki/Students:-Register-Log-in-walkthrough)
 
