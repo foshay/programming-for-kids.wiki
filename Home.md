@@ -14,4 +14,4 @@
 
 **Walkthrough 2:**  ["Student: Hello World!"](https://github.com/foshay/programming-for-kids/wiki/Students:-%22Hello-World!%22-walkthrough)
 
-**Walkthrough 3:** ["Student: Now you're really learning (Quiksort)"](https://github.com/foshay/programming-for-kids/wiki/Students:-%22Now-you're-really-learning%22)
+**Walkthrough 3:** ["Student: Now you're really learning (Quicksort)"](https://github.com/foshay/programming-for-kids/wiki/Students:-%22Now-you're-really-learning%22)
