@@ -6,7 +6,7 @@
 
 **Walkthrough 2:** ["Teacher: Hello World!"](https://github.com/foshay/programming-for-kids/wiki/Teacher:-%22Hello-World!%22)
 
-**Walkthrough 3:** ["Teacher: Now you're using Blockly (Quiksort)"](https://github.com/foshay/programming-for-kids/wiki/Teacher:-Now-you're-using-Blockly)
+**Walkthrough 3:** ["Teacher: Now you're using Blockly (Quicksort)"](https://github.com/foshay/programming-for-kids/wiki/Teacher:-Now-you're-using-Blockly)
 
 ### Tutorial for students: 
 
